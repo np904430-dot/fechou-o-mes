@@ -1,0 +1,5 @@
+[
+  {"account_id": "corrente", "name": "Conta do negócio", "type": "depository", "balances": {"current": 5393.50, "available": 5323.50, "iso_currency_code": "USD"}},
+  {"account_id": "reserva", "name": "Reserva", "type": "depository", "balances": {"current": 800.00, "available": 800.00, "iso_currency_code": "USD"}},
+  {"account_id": "cartao", "name": "Cartão do negócio", "type": "credit", "balances": {"current": 320.00, "available": 1680.00, "iso_currency_code": "USD"}}
+]
