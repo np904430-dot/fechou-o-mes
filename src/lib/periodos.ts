@@ -1,7 +1,7 @@
 export const DATA_REFERENCIA = "2026-12-27";
 export const DATA_REFERENCIA_PT_BR = "27/12/2026";
 export const ANO_REFERENCIA = 2026;
-export const MES_REFERENCIA = 12;
+export const MES_REFERENCIA: number = 12;
 
 export interface Periodo {
   inicio: string;
