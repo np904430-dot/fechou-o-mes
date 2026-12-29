@@ -30,10 +30,10 @@ export function MensagemView({ mensagem, onSugerir, desabilitado }: MensagemView
   return (
     <article
       className="rounded-2xl rounded-tl-md border border-border bg-card p-4 shadow-sm motion-safe:animate-[mensagem-in_180ms_ease-out] sm:p-5"
-      aria-label="Resposta do Sobrou Quanto"
+      aria-label="Resposta do Fechou o Mês"
       data-testid={mensagem.resposta ? `resposta-${mensagem.resposta.tipo}` : undefined}
     >
-      <p className="mb-3 text-xs font-semibold tracking-wide text-primary">Sobrou Quanto</p>
+      <p className="mb-3 text-xs font-semibold tracking-wide text-primary">Fechou o Mês</p>
       {mensagem.resposta ? (
         <RespostaView resposta={mensagem.resposta} onSugerir={onSugerir} desabilitado={desabilitado} />
       ) : (

@@ -288,7 +288,7 @@ export function SobrouQuanto() {
           <div className="flex items-center justify-between gap-3">
             <div className="min-w-0">
               <h1 className="font-display text-xl font-bold tracking-tight text-primary sm:text-2xl">
-                Sobrou Quanto
+                Fechou o Mês
               </h1>
               <p className="mt-0.5 hidden text-xs text-muted-foreground sm:block">
                 O dinheiro do ateliê, em linguagem simples.
@@ -330,7 +330,7 @@ export function SobrouQuanto() {
 
         <main
           className="flex min-w-0 flex-1 flex-col"
-          aria-label="Chat Sobrou Quanto"
+          aria-label="Chat Fechou o Mês"
           data-hydrated={historicoCarregado ? "true" : "false"}
         >
           <div className="min-h-0 flex-1 overflow-y-auto" data-testid="mensagens">
