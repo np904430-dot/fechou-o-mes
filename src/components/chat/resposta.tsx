@@ -293,7 +293,36 @@ function SaldosResposta({ resposta }: { resposta: Extract<Resposta, { tipo: "sal
           );
         })}
       </dl>
-      <div className="mt-4 overflow-hidden rounded-xl border border-border">
+      <div className="mt-4 space-y-3 min-[481px]:hidden" aria-label="Contas e saldos">
+        {contas.map((conta) => {
+          const atual = paraCentavos(conta.balances.current);
+          const disponivel = paraCentavos(conta.balances.available);
+          return (
+            <article key={conta.account_id} className="rounded-xl border border-border bg-background p-3">
+              <h4 className="break-normal text-sm font-semibold">{conta.name}</h4>
+              <dl className="mt-3 space-y-2 text-xs">
+                <div className="flex items-baseline justify-between gap-3">
+                  <dt className="shrink-0 text-muted-foreground">Tipo</dt>
+                  <dd className="break-normal text-right font-medium">{tipoConta(conta)}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-3">
+                  <dt className="shrink-0 text-muted-foreground">Saldo atual</dt>
+                  <dd className="whitespace-nowrap text-right font-display text-sm font-semibold tabular-nums">
+                    {formatarMoeda(emReais ? converterUsdCentavosParaBrl(atual) : atual, emReais)}
+                  </dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-3">
+                  <dt className="shrink-0 text-muted-foreground">Disponível</dt>
+                  <dd className="whitespace-nowrap text-right font-display text-sm font-semibold tabular-nums">
+                    {formatarMoeda(emReais ? converterUsdCentavosParaBrl(disponivel) : disponivel, emReais)}
+                  </dd>
+                </div>
+              </dl>
+            </article>
+          );
+        })}
+      </div>
+      <div className="mt-4 hidden overflow-hidden rounded-xl border border-border min-[481px]:block">
         <table className="w-full table-fixed text-left">
           <caption className="sr-only">Contas e saldos</caption>
           <thead className="bg-muted text-[11px] text-muted-foreground sm:text-xs">

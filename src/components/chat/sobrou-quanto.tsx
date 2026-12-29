@@ -104,6 +104,7 @@ export function SobrouQuanto() {
   const [historicoCarregado, setHistoricoCarregado] = useState(false);
   const [avisoArmazenamento, setAvisoArmazenamento] = useState(false);
   const fimMensagensRef = useRef<HTMLDivElement>(null);
+  const campoMensagemRef = useRef<HTMLTextAreaElement>(null);
   const temporizadorRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const sequenciaMensagemRef = useRef(0);
 
@@ -252,6 +253,7 @@ export function SobrouQuanto() {
       );
       setProcessando(false);
       setProcessandoConversaId(null);
+      campoMensagemRef.current?.focus();
       temporizadorRef.current = null;
     }, 180);
   }
@@ -364,13 +366,13 @@ export function SobrouQuanto() {
                     Pergunte sobre o dinheiro do ateliê
                   </label>
                   <Textarea
+                    ref={campoMensagemRef}
                     id="mensagem"
                     value={texto}
                     onChange={(evento) => setTexto(evento.target.value)}
                     onKeyDown={aoPressionarTecla}
                     placeholder="Pergunte sobre o dinheiro do ateliê…"
                     rows={2}
-                    disabled={processando}
                     className="max-h-32 min-h-12 resize-none rounded-xl bg-background px-3.5 py-3 text-sm leading-5 shadow-none"
                     data-testid="campo-mensagem"
                   />
