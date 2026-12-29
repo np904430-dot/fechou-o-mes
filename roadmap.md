@@ -1,9 +1,9 @@
-# Etapa 1 — Sobrou Quanto
+# Etapa 1 — Fechou o Mês
 
-- [ ] Dados fictícios e camada de serviço com cálculos em centavos.
-- [ ] Interpretação por regras dos assuntos e períodos pedidos.
-- [ ] Interface do chat, respostas com gráficos e histórico local.
-- [ ] Testes automáticos dos critérios de aceite.
-- [ ] Verificação no navegador em desktop e celular.
+- [x] Dados fictícios e camada de serviço com cálculos em centavos.
+- [x] Interpretação por regras dos assuntos e períodos pedidos.
+- [x] Interface do chat, respostas com gráficos e histórico local.
+- [x] Testes automáticos dos critérios de aceite.
+- [x] Verificação no navegador em desktop e celular.
 
-Fora do escopo: Etapa 2, backend, login, IA, credenciais e publicação.
+Fora do escopo: Etapa 2, backend, login, IA e credenciais.
